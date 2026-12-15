@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
 
 class AppRoutes{
@@ -8,6 +9,8 @@ class AppRoutes{
     switch(settings.name){
       case SplashScreen.name:
       widget=SplashScreen();
+      case SignUpScreen.name:
+      widget=SignUpScreen();
     }
 
     return MaterialPageRoute(builder: (_)=>widget);

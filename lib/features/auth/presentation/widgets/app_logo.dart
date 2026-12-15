@@ -10,11 +10,13 @@ class AppLogo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SvgPicture.asset(
-      AssetPaths.logoSvg,
-      width:width,
-      height:height,
-      fit: .scaleDown,
+    return Center(
+      child: SvgPicture.asset(
+        AssetPaths.logoSvg,
+        width:width,
+        height:height,
+        fit: .scaleDown,
+      ),
     );
   }
 }
