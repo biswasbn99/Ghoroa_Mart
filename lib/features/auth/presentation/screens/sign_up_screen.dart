@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ghoroa_mart/app/extensions/utility_extension.dart';
 import 'package:ghoroa_mart/app/validators.dart';
+import 'package:ghoroa_mart/features/auth/presentation/screens/sign_in_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/widgets/app_logo.dart';
 
@@ -147,7 +148,9 @@ class _SignUpScreenState extends State<SignUpScreen> {
     Navigator.pushNamed(context, VerifyOtpScreen.name);
   }
 
-  void _onTapSignInButton() {}
+  void _onTapSignInButton() {
+    Navigator.pushNamed(context,SignInScreen.name);
+  }
 
   @override
   void dispose() {
