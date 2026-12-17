@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ghoroa_mart/app/extensions/utility_extension.dart';
 import 'package:ghoroa_mart/app/validators.dart';
+import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/widgets/app_logo.dart';
 
 class SignUpScreen extends StatefulWidget {
@@ -119,6 +120,20 @@ class _SignUpScreenState extends State<SignUpScreen> {
                     onPressed: _onTapSignUpButton,
                     child: Text('Sign Up'),
                   ),
+                  const SizedBox(height: 16),
+                  Row(
+                    mainAxisAlignment: .center,
+                    children: [
+                      Text(
+                        'Already have an account?',
+                        style: context.textTheme.labelLarge,
+                      ),
+                      TextButton(
+                        onPressed: _onTapSignInButton,
+                        child: Text('Sign In'),
+                      ),
+                    ],
+                  ),
                 ],
               ),
             ),
@@ -128,5 +143,20 @@ class _SignUpScreenState extends State<SignUpScreen> {
     );
   }
 
-  void _onTapSignUpButton() {}
+  void _onTapSignUpButton() {
+    Navigator.pushNamed(context, VerifyOtpScreen.name);
+  }
+
+  void _onTapSignInButton() {}
+
+  @override
+  void dispose() {
+    super.dispose();
+    _emailTEController.dispose();
+    _firstNameTEController.dispose();
+    _lastNameTEController.dispose();
+    _mobileTEController.dispose();
+    _cityTEController.dispose();
+    _passwordTEController.dispose();
+  }
 }

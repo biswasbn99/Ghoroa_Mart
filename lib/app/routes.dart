@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
+import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
 
 class AppRoutes{
   static Route<dynamic>? OnGenerateRoute(RouteSettings settings){
@@ -11,6 +12,8 @@ class AppRoutes{
       widget=SplashScreen();
       case SignUpScreen.name:
       widget=SignUpScreen();
+      case VerifyOtpScreen.name:
+      widget=VerifyOtpScreen();
     }
 
     return MaterialPageRoute(builder: (_)=>widget);
