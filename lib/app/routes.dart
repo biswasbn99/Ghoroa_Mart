@@ -3,6 +3,7 @@ import 'package:ghoroa_mart/features/auth/presentation/screens/sign_in_screen.da
 import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
+import 'package:ghoroa_mart/features/shared/presentation/screens/main_nav_holder_screen.dart';
 
 class AppRoutes{
   static Route<dynamic>? OnGenerateRoute(RouteSettings settings){
@@ -17,6 +18,8 @@ class AppRoutes{
       widget=VerifyOtpScreen();
       case SignInScreen.name:
       widget=SignInScreen();
+      case MainNavHolderScreen.name:
+      widget=MainNavHolderScreen();
     }
 
     return MaterialPageRoute(builder: (_)=>widget);

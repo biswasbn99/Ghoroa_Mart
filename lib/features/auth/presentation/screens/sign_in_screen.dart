@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:ghoroa_mart/app/extensions/utility_extension.dart';
 import 'package:ghoroa_mart/app/validators.dart';
 import 'package:ghoroa_mart/features/auth/presentation/widgets/app_logo.dart';
+import 'package:ghoroa_mart/features/shared/presentation/screens/main_nav_holder_screen.dart';
 
 class SignInScreen extends StatefulWidget {
   const SignInScreen({super.key});
@@ -98,7 +99,9 @@ class _SignInScreenState extends State<SignInScreen> {
     );
   }
 
-  void _onTapSignInButton() {}
+  void _onTapSignInButton() {
+    Navigator.pushNamedAndRemoveUntil(context, MainNavHolderScreen.name, (_)=>false);
+  }
   void _onTapSignUpButton() {
     Navigator.pop(context);
   }

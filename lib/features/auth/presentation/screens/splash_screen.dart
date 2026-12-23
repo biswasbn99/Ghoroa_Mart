@@ -4,6 +4,7 @@ import 'package:ghoroa_mart/app/providers/locale_provider.dart';
 import 'package:ghoroa_mart/app/providers/theme_provider.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/widgets/app_logo.dart';
+import 'package:ghoroa_mart/features/shared/presentation/screens/main_nav_holder_screen.dart';
 import 'package:provider/provider.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -26,7 +27,7 @@ class _SplashScreenState extends State<SplashScreen> {
     await Future.delayed(Duration(seconds: 2));
     Navigator.pushNamedAndRemoveUntil(
       context,
-      SignUpScreen.name,
+      MainNavHolderScreen.name,
       (predicate) => false,
     );
   }

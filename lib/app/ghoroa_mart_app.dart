@@ -5,6 +5,7 @@ import 'package:ghoroa_mart/app/providers/locale_provider.dart';
 import 'package:ghoroa_mart/app/providers/theme_provider.dart';
 import 'package:ghoroa_mart/app/routes.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
+import 'package:ghoroa_mart/features/shared/presentation/providers/main_nav_holder_provider.dart';
 import 'package:ghoroa_mart/l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
 
@@ -32,6 +33,7 @@ class _GhoroaMartAppState extends State<GhoroaMartApp> {
       providers: [
         ChangeNotifierProvider.value(value: _localeProvider),
         ChangeNotifierProvider.value(value: _themeProvider),
+        ChangeNotifierProvider(create: (_)=>MainNavHolderProvider()),
       ],
       child: Consumer<ThemeProvider>(
         builder: (context, _, _) {
