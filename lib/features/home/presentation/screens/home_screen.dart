@@ -4,6 +4,8 @@ import 'package:ghoroa_mart/features/home/presentation/widgets/home_carousel_sli
 import 'package:ghoroa_mart/features/home/presentation/widgets/home_category_section.dart';
 import 'package:ghoroa_mart/features/home/presentation/widgets/home_search_bar.dart';
 import 'package:ghoroa_mart/features/home/presentation/widgets/home_section_header.dart';
+import 'package:ghoroa_mart/features/shared/presentation/providers/main_nav_holder_provider.dart';
+import 'package:provider/provider.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -27,7 +29,12 @@ class _HomeScreenState extends State<HomeScreen> {
             const SizedBox(height: 12),
             HomeCarouselSlider(),
             const SizedBox(height: 12),
-            HomeSectionHeader(title: 'Category', onTapSeeAll: () {}),
+            HomeSectionHeader(
+              title: 'Category',
+              onTapSeeAll: () {
+                context.read<MainNavHolderProvider>().moveToCategory();
+              },
+            ),
             const SizedBox(height: 12),
             HomeCategorySection(),
           ],
