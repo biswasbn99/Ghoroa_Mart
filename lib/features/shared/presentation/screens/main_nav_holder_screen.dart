@@ -3,6 +3,7 @@ import 'package:ghoroa_mart/app/app_colors.dart';
 import 'package:ghoroa_mart/features/category/presentation/screens/category_screen.dart';
 import 'package:ghoroa_mart/features/home/presentation/screens/home_screen.dart';
 import 'package:ghoroa_mart/features/shared/presentation/providers/main_nav_holder_provider.dart';
+import 'package:ghoroa_mart/features/wishlist/presentation/screens/wishlist_screen.dart';
 import 'package:provider/provider.dart';
 
 class MainNavHolderScreen extends StatefulWidget {
@@ -19,7 +20,7 @@ class _MainNavHolderScreenState extends State<MainNavHolderScreen> {
     HomeScreen(),
     CategoryScreen(),
     HomeScreen(),
-    HomeScreen(),
+    WishlistScreen(),
   ];
   @override
   Widget build(BuildContext context) {

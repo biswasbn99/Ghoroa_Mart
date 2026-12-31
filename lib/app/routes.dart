@@ -3,7 +3,9 @@ import 'package:ghoroa_mart/features/auth/presentation/screens/sign_in_screen.da
 import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
+import 'package:ghoroa_mart/features/products/presentation/screens/products_by_category_screen.dart';
 import 'package:ghoroa_mart/features/shared/presentation/screens/main_nav_holder_screen.dart';
+import 'package:ghoroa_mart/features/wishlist/presentation/screens/wishlist_screen.dart';
 
 class AppRoutes{
   static Route<dynamic>? OnGenerateRoute(RouteSettings settings){
@@ -20,6 +22,11 @@ class AppRoutes{
       widget=SignInScreen();
       case MainNavHolderScreen.name:
       widget=MainNavHolderScreen();
+      case ProductsByCategoryScreen.name:
+      final categoryName=settings.arguments as String;
+      widget=ProductsByCategoryScreen(categoryName: categoryName);
+      case WishlistScreen.name:
+      widget=WishlistScreen();
     }
 
     return MaterialPageRoute(builder: (_)=>widget);
