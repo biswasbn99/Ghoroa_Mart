@@ -17,7 +17,7 @@ class _WishlistScreenState extends State<WishlistScreen> {
       appBar: AppBar(title: Text('Wishlist'),),
       body: GridView.builder(
         itemCount: 30,
-        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, crossAxisSpacing: 2,mainAxisSpacing: 4),
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, crossAxisSpacing: 0,mainAxisSpacing: 8),
         
          itemBuilder: (context, index){
           return FittedBox(child: ProductItem(),);

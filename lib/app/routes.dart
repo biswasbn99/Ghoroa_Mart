@@ -3,6 +3,7 @@ import 'package:ghoroa_mart/features/auth/presentation/screens/sign_in_screen.da
 import 'package:ghoroa_mart/features/auth/presentation/screens/sign_up_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/splash_screen.dart';
 import 'package:ghoroa_mart/features/auth/presentation/screens/verify_otp_screen.dart';
+import 'package:ghoroa_mart/features/products/presentation/screens/product_details_screen.dart';
 import 'package:ghoroa_mart/features/products/presentation/screens/products_by_category_screen.dart';
 import 'package:ghoroa_mart/features/shared/presentation/screens/main_nav_holder_screen.dart';
 import 'package:ghoroa_mart/features/wishlist/presentation/screens/wishlist_screen.dart';
@@ -27,6 +28,8 @@ class AppRoutes{
       widget=ProductsByCategoryScreen(categoryName: categoryName);
       case WishlistScreen.name:
       widget=WishlistScreen();
+      case ProductDetailsScreen.name:
+      widget=ProductDetailsScreen();
     }
 
     return MaterialPageRoute(builder: (_)=>widget);
